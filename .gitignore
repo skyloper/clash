@@ -5,3 +5,22 @@ clash.yml.before-*
 stash*.yaml
 provider/*.yaml
 ruleset/*.before-*
+
+# Local configurations and their backups can contain subscription URLs or credentials.
+/clash*.yml*
+/clash*.yaml*
+/config.yml*
+/config.yaml*
+/stash*.yml*
+/stash*.yaml*
+/provider/
+/profiles/
+/.env
+/.env.*
+
+# Runtime databases and logs can contain connection history.
+/cache.db*
+/database.sqlite*
+/logs/
+/FlClash.lock
+.DS_Store
